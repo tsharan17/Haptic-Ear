@@ -9,12 +9,14 @@
 **A wearable that turns the direction of a sound into vibration.**<br>
 Built for people with reduced hearing, and for anyone in a place too noisy to hear danger coming.
 
+🥈 **2nd prize and Health-Tech domain winner**, Visionova 24-hour Hardware Hackathon 2026, Anurag University<br>
+🥉 **3rd prize**, Enable Ideathon 2026, IIT Madras
+
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![platform: ESP32](https://img.shields.io/badge/platform-ESP32-e7352c?logo=espressif&logoColor=white)
 ![language: Arduino C++](https://img.shields.io/badge/language-Arduino%20C%2B%2B-00979d?logo=arduino&logoColor=white)
 ![simulation: MATLAB and Simulink](https://img.shields.io/badge/simulation-MATLAB%20and%20Simulink-e16737)
 ![connectivity: fully offline](https://img.shields.io/badge/connectivity-fully%20offline-2ea44f)
-![awards: 2nd and 3rd prizes](https://img.shields.io/badge/awards-2nd%20and%203rd%20prizes-d4a017)
 
 **[See it](#see-it)** · **[How it works](#how-it-works)** · **[Run it yourself](#run-it-yourself)**
 
@@ -36,12 +38,7 @@ Built for people with reduced hearing, and for anyone in a place too noisy to he
 
 ## Contents
 
-[Achievements](#achievements) · [The problem](#the-problem) · [See it](#see-it) · [How it works](#how-it-works) · [Two firmware versions](#two-firmware-versions) · [Hardware](#hardware) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Where it could help](#where-it-could-help) · [What is next](#what-is-next) · [Tech stack](#tech-stack) · [Licence](#licence)
-
-## Achievements
-
-🥈 **2nd prize**, Visionova 24-hour hardware hackathon, Anurag University (2026), and Health-Tech domain winner<br>
-🥉 **3rd prize**, Enable Ideathon, IIT Madras (2026)
+[The problem](#the-problem) · [See it](#see-it) · [How it works](#how-it-works) · [Two firmware versions](#two-firmware-versions) · [Hardware](#hardware) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Where it could help](#where-it-could-help) · [What is next](#what-is-next) · [Tech stack](#tech-stack) · [Licence](#licence)
 
 ## The problem
 
