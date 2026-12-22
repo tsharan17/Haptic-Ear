@@ -14,6 +14,7 @@ Built for people with reduced hearing, and for anyone in a place too noisy to he
 ![language: Arduino C++](https://img.shields.io/badge/language-Arduino%20C%2B%2B-00979d?logo=arduino&logoColor=white)
 ![simulation: MATLAB and Simulink](https://img.shields.io/badge/simulation-MATLAB%20and%20Simulink-e16737)
 ![connectivity: fully offline](https://img.shields.io/badge/connectivity-fully%20offline-2ea44f)
+![awards: 2nd and 3rd prizes](https://img.shields.io/badge/awards-2nd%20and%203rd%20prizes-d4a017)
 
 **[See it](#see-it)** · **[How it works](#how-it-works)** · **[Run it yourself](#run-it-yourself)**
 
@@ -35,7 +36,12 @@ Built for people with reduced hearing, and for anyone in a place too noisy to he
 
 ## Contents
 
-[The problem](#the-problem) · [See it](#see-it) · [How it works](#how-it-works) · [Two firmware versions](#two-firmware-versions) · [Hardware](#hardware) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Recognition](#recognition) · [Where it could help](#where-it-could-help) · [What is next](#what-is-next) · [Tech stack](#tech-stack) · [Licence](#licence)
+[Achievements](#achievements) · [The problem](#the-problem) · [See it](#see-it) · [How it works](#how-it-works) · [Two firmware versions](#two-firmware-versions) · [Hardware](#hardware) · [Run it yourself](#run-it-yourself) · [Repository map](#repository-map) · [What is and is not verified](#what-is-and-is-not-verified) · [Where it could help](#where-it-could-help) · [What is next](#what-is-next) · [Tech stack](#tech-stack) · [Licence](#licence)
+
+## Achievements
+
+🥈 **2nd prize**, Visionova 24-hour hardware hackathon, Anurag University (2026), and Health-Tech domain winner<br>
+🥉 **3rd prize**, Enable Ideathon, IIT Madras (2026)
 
 ## The problem
 
@@ -147,11 +153,6 @@ Run `simulation/haptic_ear_3mic_full_simulation.m` in MATLAB (Signal Processing 
 | TinyML features | Computed from loudness across microphones, not from a true frequency spectrum |
 | Front and back | The TinyML version drives front and rear motors the same, so it does not separate them yet |
 | User testing | None documented here |
-
-## Recognition
-
-🥈 **2nd**, Visionova 24-hour hardware hackathon, Anurag University (2026)<br>
-🥉 **3rd**, Enable Ideathon, IIT Madras (2026)
 
 ## Where it could help
 
